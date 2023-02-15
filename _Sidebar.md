@@ -7,6 +7,18 @@
 - [Kennismakingsopdracht](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kennismakingsopdracht)
 - [Eindopdracht](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Eindopdracht)
 
+# Onderzoek
+
+- [Onderzoek](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Onderzoek)
+
+## Workshops
+
+- [Animatie](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Animatie)
+
+## Gastcolleges
+
+- [NAAM](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/NAAM)
+
 ## Planning
 
 - [Planning](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Planning)
