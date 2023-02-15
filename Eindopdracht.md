@@ -2,15 +2,25 @@
 
 # Eindopdracht
 
-Dit herionder moet ff mooi aangepast worden:
+Voor de eindopdracht kon ik een keuze maken uit de volgende 4 opdrachten:
 
-1. Welke eindopdracht ga ik kiezen?
-   Ik wil de eindopdracht doen met het vuurwerk.
-2. Ideeën?
-   Ik heb een paar ideeën, waarvan ik niet weet of het helemaal mogelijk is. Ik wil eigenlijk vooral coole effecten make met particles als dat kan (moet moderne "verwerk" voorstellen). Het lijkt me ook wel cool om een soort water effect te doen met druppels of cirkels. Misschien kan ik ook een muziekje toevoegen.
-3. Waar ligt mijn focus op dit moment?
-   Voor nu ga ik mijn focus leggen om te leren hoe ik moet animeren, ik heb hier namelijk weinig ervaring mee in css. Hiervoor zal ik inspiratie bronnen gebruiken. Verder wil ik ook inspireren met glows en het creeëren van vormen met kleine vormpjes daarbinnen.
-4. Inspiraties:
+1. Modulair bedieningspaneel
+2. Interactieve vuurwerkshow
+3. Maak een 3D Rubik's kubus
+4. Tailwind zonder Tailwind, met moderne CSS
+
+## Mijn keuze voor de eindopdracht
+
+Voor de eindopdracht, sprak de interactieve vuurwerkshow mij het meest aan. Omdat ik inspiratie kreeg van de drone shows, leek het me leuk om een vuurwerkshow te maken met particles.
+
+## Ideeën
+
+1. Als het mogelijk is: effecten en vormen vormen met particles.
+2. Als je met je muis beweegt, volgen een aantal particles ook de muis.
+3. Als het mogelijk is: effecten met water, druppels of cirkels.
+4. Op de beat van een muziekje bewegen.
+
+Ik heb verder ook wat codepens gevonden ter inspiratie voor dit project dat allemaal met particles te maken heeft:
 
 - https://blog.avada.io/css/water-effects
 - https://freefrontend.com/css-particle-backgrounds/
