@@ -14,6 +14,7 @@
 ## Workshops
 
 - [Animatie](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Animatie)
+- [Kleur](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kleur)
 
 ## Gastcolleges
 
