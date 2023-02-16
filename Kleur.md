@@ -4,7 +4,7 @@
 
 - smashingmagazine.com
 
-# Notes dump / losse notes
+# Color spaces
 
 color spaces: hoeveel kleuren een bepaalde scherm of systeem aan kan.
 
