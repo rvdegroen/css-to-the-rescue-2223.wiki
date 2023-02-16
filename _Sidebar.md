@@ -18,7 +18,7 @@
 
 ## Gastcolleges
 
-- [NAAM](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/NAAM)
+- [Kilian Valkhof](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kilian-Valkhof)
 
 ## Planning
 
