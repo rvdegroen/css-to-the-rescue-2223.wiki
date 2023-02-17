@@ -15,10 +15,14 @@ Voor de eindopdracht, sprak de interactieve vuurwerkshow mij het meest aan. Omda
 
 ## Ideeën
 
+Ik heb een aantal ideeën voor de eindopdracht:
+
 1. Als het mogelijk is: effecten en vormen vormen met particles.
 2. Als je met je muis beweegt, volgen een aantal particles ook de muis.
 3. Als het mogelijk is: effecten met water, druppels of cirkels.
 4. Op de beat van een muziekje bewegen.
+
+[[/images/ideas.png]]
 
 Ik heb verder ook wat codepens gevonden ter inspiratie voor dit project dat allemaal met particles te maken heeft:
 
@@ -53,3 +57,9 @@ Mijn moodboard:
 Mijn woord web:
 
 [[/images/woordweb.png]]
+
+# Storyboard
+
+Ik heb gemerkt dat ik het toch heel lastig vond om iets te bedenken met het vuurwerk en heb ik daarom een storyboard gemaakt. Het idee is dat je scrollt en de animatie gaat lopen. Verder wilde ik ook iets met muziek en het op ritme doen.
+
+[[/images/storyboard.png]]
