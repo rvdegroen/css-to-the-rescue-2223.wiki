@@ -41,3 +41,15 @@ Ik heb verder ook wat codepens gevonden ter inspiratie voor dit project dat alle
 - https://codepen.io/medhy/pen/BawPrgx
 - https://codepen.io/mi2oon/pen/ezWPRW
 - https://codepen.io/ilithya/pen/yYZBgK
+
+# Inspiratie
+
+Ter inspiratie heb ik een moodboard en een woord web gemaakt.
+
+Mijn moodboard:
+
+[[/images/moodboard.png]]
+
+Mijn woord web:
+
+[[/images/woordweb.png]]

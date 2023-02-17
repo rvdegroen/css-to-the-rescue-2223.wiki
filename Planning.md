@@ -9,3 +9,5 @@ Ik zat samen in het groepje met Nina, Whitney en Laurens. Wij hadden het onderwe
 # Week 2
 
 In deze week hebben we een workshops gehad en een gastcollege van [INSERTNAME]. Ik heb 2 workshops gevolgd, namelijk de [animation workshop](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Animatie) workshop en de [kleur workshop](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kleur). Over het gastcollege kan je meer lezen op [deze](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kilian-Valkhof) pagina.
+
+Voor mijn eindopdracht heb ik een moodboard gemaakt, een woord web en
