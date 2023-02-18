@@ -46,6 +46,10 @@ Ik heb verder ook wat codepens gevonden ter inspiratie voor dit project dat alle
 - https://codepen.io/mi2oon/pen/ezWPRW
 - https://codepen.io/ilithya/pen/yYZBgK
 
+# Gekozen idee
+
+over fireworks naar command panel
+
 # Inspiratie
 
 Ter inspiratie heb ik een moodboard en een woord web gemaakt.
