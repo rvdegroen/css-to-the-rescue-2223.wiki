@@ -11,3 +11,5 @@ Ik zat samen in het groepje met Nina, Whitney en Laurens. Wij hadden het onderwe
 In deze week hebben we een workshops gehad en een gastcollege van Kilian Valkhof. Ik vond deze presentatie heel interessant en leerzaam. Ik heb hier ook aantekeningen van gemaakt, die je kan lezen op [deze pagina](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kilian-Valkhof).
 
 Ik heb deze week 2 workshops gevolgd, namelijk de [animation workshop](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Animatie) workshop en de [kleur workshop](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kleur). Allebei de onderwerpen vond ik interessant en heb ik meer van geleerd.
+
+Ik heb ook gewerkt aan mijn eindopdracht. Ik heb eerst
