@@ -201,9 +201,15 @@ Het idee: als je scrollt dan loopt de animatie. Verder wilde ik ook iets met muz
 
 ## Modulair bedieningspaneel
 
-Voor het modulair bedieningspaneel heb ik een ander storyboard gemaakt. Ik heb dit gemaakt, zodat ik een beter idee heb wat ik visueel wil maken.
+Voor het modulair bedieningspaneel vond ik het lastig om een storyboard te maken, omdat ik het isometrisch wilde schetsen. Ik heb daarom een soort van "single panel storyboard" gemaakt, waarin ik vooral laat zien wat ik wil animeren en hoe ik het eruit wil laten zien. Ik heb dit in Figma gemaakt met de isometric plugin.
 
-[[/images/storyboard2.png]]
+[[/images/house.png]]
+
+Ik wilde een beetje spelen met de lay-out en de kleuren, maar in Figma duurde het heel lang, dus ben ik overgestapt naar Blender voor deze "schets".
+
+[[/images/house2.png]]
+
+Door de twee verschillende stijlen (2D vs meer 3D) naast elkaar te plaatsen, heb ik mijn eerste "one panel storyboard" wat meer kunnen waarderen, omdat ik het in 3D wat minder vond. Ik heb hierdoor ook een beter beeld gekregen wat ik wel en wat ik niet terug wil zijn in mijn eindproduct.
 
 # Experimentjes
 
@@ -224,3 +230,5 @@ Screenshots van dit experimentje:
 ## Modulair bedieningspaneel
 
 Eind week 2 heb ik pas besloten om voor deze eindopdracht te kiezen. Ik heb dus eerst inspiratie gezocht en ben pas begonnen met experimenteren aan het begin van week 3.
+
+### Experiment 1 | naam
