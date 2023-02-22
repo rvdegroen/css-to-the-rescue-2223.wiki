@@ -15,3 +15,9 @@ Ik heb deze week 2 workshops gevolgd, namelijk de [animation workshop](https://g
 Ik heb ook gewerkt aan mijn eindopdracht. Ik heb eerst wat inspiratie opgezocht, een moodboard en een woordweb gemaakt, ideeën bedacht, een storyboard gemaakt en een beetje geëxperimenteerd in codepen. Aan het eind van de week viel mijn keuze voor de eindopdracht erg tegen en ben ik van interactieve vuurwerkshow veranderd naar het modulair bedieningspaneel. Ik heb hier ook inspiratie voor gezocht, een moodboard, woordweb en een storyboard voor gemaakt. Meer over de eindopdracht kan je lezen op [de einpdracht pagina](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Eindopdracht).
 
 # Week 3
+
+In deze week heb ik 3 workshops gevolgd van Sanne over [gradients](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Gradients), [vormpjes maken](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Vormpjes-maken) & [filters](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Filters).
+
+Ik vond de workshop van het maken van vormpjes ook interessant en heel erg nuttig voor mijn eindopdracht, omdat wij het ook hebben gehad over isometrisch perspectief.
+
+Ik vond de workshop over de filters echt ontzettend cool, omdat ik er blind in ging. Ik wist niet wat het was, maar wat ik zag was zo ontzettend leerzaam en nu hoef ik niet steeds Figma te gebruiken om icons in zwart of wit te veranderen.
