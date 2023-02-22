@@ -1,5 +1,55 @@
 # Inhoud
 
+# Over deze workshop
+
+In deze workshop hebben wij het gehad over verschillende gradients. In totaal zijn er 6, maar er zijn 3 belangrijke, waar ik het over ga hebben en waar wij ht over hebben gehad.
+
+# Gradients
+
+## Basis code
+
+De basis code die wij steeds hebben gebruikt is als volgt (voor het positioneren van een kubus in het midden van de pagina):
+
+```
+
+body {
+	min-height:100dvh;
+	margin:0;
+
+	display:grid;
+	place-content:center;
+}
+
+div {
+	width:80vmin;
+	aspect-ratio:2;
+
+	background-color:silver;
+
+```
+
+Voor elke gradient hebben wij de basis code bovenaan de CSS staan. Dit vormt de basis voor de rest.
+
+## Linear gradient
+
+Bij een linear gradient kan je de volgende dingen doen:
+
+- Maken van een gradient
+- Twee kleuren strak op elkaar laten staan
+- Strak op elkaar overlopen qua kleur
+
+## Radial gradient
+
+Bij een radial gradient kan je de volgende dingen doen:
+
+- Boogjes maken
+
+## Conic gradient
+
+# Reflectie
+
+Ik vond de workshop over de gradients interessant en ik heb nieuwe dingen gezien, waarvan ik niet eens wist dat dit kon met gradients.
+
 # Dump
 
 basic:

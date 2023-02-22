@@ -15,6 +15,9 @@
 
 - [Animatie](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Animatie)
 - [Kleur](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kleur)
+- [Gradients](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Gradients)
+- [Vormpjes maken](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Vormpjes-maken)
+- [Filters](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Filters)
 
 ## Gastcolleges
 
