@@ -1,1 +1,0 @@
-- clippy: https://bennettfeely.com/clippy/ - voor het maken van vormpjes
