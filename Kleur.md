@@ -1,49 +1,45 @@
 # Inhoud
 
-# Handige linkjes
-
-- smashingmagazine.com
-
 # Color spaces
 
-color spaces: hoeveel kleuren een bepaalde scherm of systeem aan kan.
+Je hebt verschillende color spaces waarin je kan werken. Een color space is een bepaalde kleuren hoeveelheid. De color space kan het uiterlijk van de kleur veranderen. Het kiezen van een color space is ook afhankelijk hoeveel kleuren een bepaald scherm of systeem dat aan kan.
 
-Verschillende color spaces:
+Er zijn verschillende color spaces:
 
-- hsl (voor schermen)
-- srgb
-- rgb (voor papier)
-- adobe colors (in adobe kan je dat instellen op srgb)
-- p3 (safari ondersteunt)
+- HSL (voor schermen)
+- sRGB
+- RGB (voor papier)
+- Adobe Colors (in adobe kan je dat instellen op srgb)
+- P3 (safari en iphones ondersteunen dit)
 
 je kan checken op: www.css.land./lch
 
-altijd:
-
-- lch waarde EN rgb waarde
+Gebruik altijd een LCH waarde EN RGB.
 
 # Color functions
 
-1. stel je wilt papaya whip en hot pink wilt mixen? Css kan dit voor je doen:
-
-- kan met color-mix function
+Met color functions kun je kleuren mixen. Je kan zo bijvoorbeeld een kleur met een andere kleur mixen in CSS met de `color-mix` function:
 
 ```
 
+/* CSS */
+/* blend color is hoeveel percentage van 1 kleur in de andere kleur zit */
+
 color-mix( [set resulting color space in hsl/rgb], [base color] [percentage] , [into blend color] )
-
-// blend color is hoeveel percentage van 1 kleur in de andere kleur zit
-
 
 ```
 
 # Color contrast
 
-1. Met color contrast kan je checken of de contrast hoog genoeg is
+Met color contrast kan je checken of de contrast hoog genoeg is.
 
 ```
-// je geeft zelf de kleuren mee, waaruit ie kan kiezen, dat is voor de vs
+
+/* CSS */
+/* je geeft zelf de kleuren mee, waaruit ie kan kiezen, dat is voor de vs */
 
 color-contrast([based on this color] vs , [this color])
 
 ```
+
+Interessant om te lezen: https://www.smashingmagazine.com/2023/01/creating-high-contrast-design-system-css-custom-properties/
