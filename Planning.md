@@ -18,6 +18,14 @@ Ik heb ook gewerkt aan mijn eindopdracht. Ik heb eerst wat inspiratie opgezocht,
 
 In deze week heb ik 3 workshops gevolgd van Sanne over [gradients](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Gradients), [vormpjes maken](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Vormpjes-maken) & [filters](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Filters).
 
-Ik vond de workshop van het maken van vormpjes ook interessant en heel erg nuttig voor mijn eindopdracht, omdat wij het ook hebben gehad over isometrisch perspectief.
+De workshop van gradients vond ik leerzaam, omdat ik niet wist hoeveel verschillende dingen je ermee kunt doen, bijvoorbeeld het maken van verschillende vormpjes.
 
-Ik vond de workshop over de filters echt ontzettend cool, omdat ik er blind in ging. Ik wist niet wat het was, maar wat ik zag was zo ontzettend leerzaam en nu hoef ik niet steeds Figma te gebruiken om icons in zwart of wit te veranderen.
+Ik vond de workshop van het maken van vormpjes interessant en heel erg nuttig voor mijn eindopdracht, omdat we het hebben gehad over isometrisch perspectief.
+
+Ik vond de workshop over de filters echt ontzettend cool, omdat ik er blind in ging en ik het niet wist waar filters over zou gaan, omdat ik er nog nooit van heb gehoord. Wat ik zag was zo ontzettend leerzaam en nu hoef ik niet steeds Figma te gebruiken om icons in zwart of wit te veranderen.
+
+Aan het eind van de week heb ik mijn verschillende experimentjes laten zien, waarin ik verschillende soorten gras heb gemaakt. Dit kan je vinden in mijn experimenten map van de repository. Ik heb ook 2 bestanden erbij staan die niet van mij zijn. De bron staat vermeld in de HTML, maar was meer als inspiratie voor mezelf, omdat mijn eerste experimentje niet lukte, mijn tweede wel (tutorial van Jhey Tompskins), maar te gecompliceerd was en de andere twee heb ik ik als alternatief gevonden, maar zijn dus niet van mijzelf. Ik heb ook aangegeven dat ik verder zou gaan met het bouwen van mijn project. Inmiddels heb ik mijn eerste experiment op kunnen lossen dus ga ik hiermee verder en probeer ik na de vakantie alles af te hebben.
+
+# Week 4
+
+Ik heb in de vakantie doorgewerkt aan mijn eindopdracht, waardoor ik deze week [dit] af heb kunnen krijgen.
