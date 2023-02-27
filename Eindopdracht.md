@@ -231,4 +231,8 @@ Screenshots van dit experimentje:
 
 Eind week 2 heb ik pas besloten om voor deze eindopdracht te kiezen. Ik heb dus eerst inspiratie gezocht en ben pas begonnen met experimenteren aan het begin van week 3.
 
-### Experiment 1 | naam
+### Experimentjes
+
+Om deze pagina niet te lang te maken kan je alles lezen over elk experiment op de [eindopdracht experimenten pagina](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Eindopdracht-experimenten).
+
+### Belangrijkste iteraties

@@ -6,6 +6,7 @@
 
 - [Kennismakingsopdracht](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Kennismakingsopdracht) ✔
 - [Eindopdracht](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Eindopdracht) ❌
+- [Eindopdracht-experimenten](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Eindopdracht-experimenten) ❌
 
 ## Workshops
 
