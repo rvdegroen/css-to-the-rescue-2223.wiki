@@ -12,7 +12,7 @@ Voor mijn eindopdracht wik ik een isometrisch veld maken met een huisje en boomp
 
 [[/images/house.png]]
 
-# Experiment :Gras
+# Experiment: Gras
 
 Mijn eerste experiment was het maken van gras in week 3 (ik ben toen van opdracht veranderd). Al mijn gras experimenten kan je vinden in de experimenten map van de root folder van de repository, vervolgens ga je naar de "grass" map.
 
