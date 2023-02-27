@@ -84,3 +84,5 @@ Map van de repository waar dit experiment zich in bevindt:
 Screenshot van het resultaat:
 
 [[/images/grass-experiment7.png]]
+
+Uiteindelijk is dit het experiment waarop ik verder ben gaan bouwen.

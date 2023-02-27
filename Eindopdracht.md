@@ -17,15 +17,13 @@ Ik ben daarom overgestapt naar het modulair bedieningspaneel, omdat ik het werk 
 
 In week 2 heb ik wel nog werk van de vuurwerkshow, dus ik laat dat nog wel zien.
 
-# Inspiratie
+# Interactieve vuurwerkshow
 
-Voor zowel de vuurwerkshow en het bedieningspaneel ben ik op zoek gegaan naar wat inspiratie. Belangrijk is om te onthouden dat ik in week 2 van dit semester ben overgestapt van de vuurwerkshow naar het bedieningspaneel.
+In dit stukje zal ik alles vertellen over wat ik heb gedaan voor deze opdracht. Ik ben er uiteindelijk mee gestopt in week 2 en ben verder gegaan met het modulair bedieningspaneel. Het modulair bedieningspaneel kan je onder deze opdracht vinden.
+
+## Inspiratie
 
 Ik heb wat codepens opgezocht, een moodboard en een woordweb gemaakt ter inspiratie voor deze opdracht.
-
-## Interactieve vuurwerkshow
-
-In dit stukje lees je meer over mijn inspiratie van de vuurwerkshow.
 
 ### Codepens
 
@@ -63,9 +61,53 @@ Met behulp van mijn moodboard heb ik een woordweb gemaakt om losse ideeën die i
 
 [[/images/woordweb.png]]
 
-## Modulair bedieningspaneel
+## Ideeën
+
+Ik heb wat ideeën gekregen met behulp van de inspiratie bronnen.
+Ik heb de volgende ideeën bedacht die mij leuk leken om uit te werken:
+
+1. Animatie op scroll
+2. Animatie op ritme van een muziekje
+3. Animatie met knopjes
+4. Galaxy themed vuurwerkshow
+5. Particles (drones themed) vuurwerkshow
+6. Vormen vormen met particles
+7. Particles volgt cursor
+8. Water gerelateerde effecten (druppels, cirkels)
+
+## Storyboard
+
+Ik heb voor mezelf een storyboard gemaakt, zodat ik mijn uiteindelijke idee beter in kaart kan brengen en zodat ik zeker weet wat ik wil doen.
+
+Ik heb gemerkt dat ik het toch heel lastig vond om iets te bedenken met het vuurwerk. Ik heb dit storyboard een beetje uit wanhoop gemaakt, omdat ik niet zeker meer wist of ik wel met deze opdracht verder wilde gaan (ik ben dus hierna er ook mee gestopt).
+
+Het idee: als je scrollt dan loopt de animatie. Verder wilde ik ook iets met muziek en het op ritme doen.
+
+[[/images/storyboard.png]]
+
+## Experimentje
+
+Ik ben geëindigt met 1 vuurwerk experimentje, omdat ik daarna ben overgestapt naar het modulair bedieningspaneel.
+
+In week 2 zat ik nog met de vuurwerkshow, waar ik langzamerhand steeds minder zin in kreef. Ik ben toen geëindigt met de volgende kleine animatie en heb er toen mee besloten om te stoppen en om over te stappen naar het modulair bedieningspaneel.
+
+Mijn codepen:
+
+https://codepen.io/rvdegroen/pen/poOJdgK
+
+Screenshots van dit experimentje:
+
+[[/images/vuurwerk.png]]
+
+# Modulair bedieningspaneel
+
+Eind week 2 heb ik pas besloten om voor deze eindopdracht te kiezen. Ik heb dus eerst inspiratie gezocht en ben pas begonnen met experimenteren aan het begin van week 3. Ik heb deze opdracht gekozen, omdat ik in week 2 heel veel inspiratie kreeg door andere studenten, terwijl ik voor mijn vuurwerkshow nauwelijks een idee had van wat ik nou echt wilde doen.
 
 In dit stukje lees je meer over mijn inspiratie van het modulair bedieningspaneel.
+
+## Inspiratie
+
+Voor inspiratie heb ik codepens gezocht, een moodboard en een woordweb gemaakt.
 
 ### Codepens
 
@@ -97,13 +139,6 @@ Props:
 
 - Pure CSS kerstboom: https://codepen.io/johnnyfekete/pen/YzGEMKx
 
-### Tutorials
-
-Naast codepens heb ik tutorials gevonden die mij kunnen helpen:
-
-- tutorial voor 3d model huisje: https://www.youtube.com/watch?v=ZTwZldeo_Ls
-- https://frontend.horse/articles/creating-3d-illustrations-with-css/
-
 ### Moodboard
 
 Voor meer inspiratie heb ik een moodboard gemaakt. Dit kan mij ideeën geven over hoe ik mijn eindopdracht wil ontwerpen.
@@ -116,26 +151,9 @@ Ik heb ook een woordweb gemaakt met behulp van mijn moodboard. Ik heb alle woord
 
 [[/images/woordweb2.png]]
 
-# Ideeën
+## Ideeën
 
-Ik heb wat ideeën gekregen met behulp van de inspiratie die ik heb gekregen. Belangrijk is om te onthouden dat ik in week 2 van dit semester ben overgestapt van de vuurwerkshow naar het bedieningspaneel.
-
-## Interactieve vuurwerkshow
-
-Voor de vuurwerkshow had ik een aantal ideeën bedacht die mij leuk leken om uit te werken:
-
-1. Animatie op scroll
-2. Animatie op ritme van een muziekje
-3. Animatie met knopjes
-4. Galaxy themed vuurwerkshow
-5. Particles (drones themed) vuurwerkshow
-6. Vormen vormen met particles
-7. Particles volgt cursor
-8. Water gerelateerde effecten (druppels, cirkels)
-
-## Modulair bedieningspaneel
-
-Voor mijn uiteindelijke opdracht heb ik de volgende ideeën:
+Voor deze opdracht heb ik bedacht om een landschapje/kamer/huisje te maken met de volgende ideeën:
 
 Omgeving:
 
@@ -187,19 +205,7 @@ Als ik tijd over heb:
 - Veranderen van weer (regen, zon, sneeuw, bewolkt)
 - Veranderen van seizoenen
 
-# Storyboard
-
-Ik heb voor mezelf een storyboard gemaakt, zodat ik mijn uiteindelijke idee beter in kaart kan brengen en zodat ik zeker weet wat ik wil doen.
-
-## Interactieve vuurwerkshow
-
-Ik heb gemerkt dat ik het toch heel lastig vond om iets te bedenken met het vuurwerk. Ik heb dit storyboard een beetje uit wanhoop gemaakt, omdat ik niet zeker meer wist of ik wel met deze opdracht verder wilde gaan (ik ben dus hierna er ook mee gestopt).
-
-Het idee: als je scrollt dan loopt de animatie. Verder wilde ik ook iets met muziek en het op ritme doen.
-
-[[/images/storyboard.png]]
-
-## Modulair bedieningspaneel
+## Storyboard
 
 Voor het modulair bedieningspaneel vond ik het lastig om een storyboard te maken, omdat ik het isometrisch wilde schetsen. Ik heb daarom een soort van "single panel storyboard" gemaakt, waarin ik vooral laat zien wat ik wil animeren en hoe ik het eruit wil laten zien. Ik heb dit in Figma gemaakt met de isometric plugin.
 
@@ -211,28 +217,26 @@ Ik wilde een beetje spelen met de lay-out en de kleuren, maar in Figma duurde he
 
 Door de twee verschillende stijlen (2D vs meer 3D) naast elkaar te plaatsen, heb ik mijn eerste "one panel storyboard" wat meer kunnen waarderen, omdat ik het in 3D wat minder vond. Ik heb hierdoor ook een beter beeld gekregen wat ik wel en wat ik niet terug wil zijn in mijn eindproduct.
 
-# Experimentjes
-
-Ik ben geëindigt met 1 vuurwerk experimentje, omdat ik daarna ben overgestapt. Ik ga hier voornamelijk in op de experimentjes van de eindopdracht die ik uiteindelijk heb gekozen: het modulair bedieningspaneel.
-
-## Interactieve vuurwerkshow
-
-Aan het eind van week 2 ben ik gaan experimenteren. Op dit moment zat ik nog met de vuurwerkshow, waar ik langzamerhand steeds minder zin in had. Ik ben toen geëindigt met de volgende kleine animatie en heb er toen mee besloten om te stoppen en om over te stappen naar het modulair bedieningspaneel.
-
-Mijn codepen:
-
-https://codepen.io/rvdegroen/pen/poOJdgK
-
-Screenshots van dit experimentje:
-
-[[/images/vuurwerk.png]]
-
-## Modulair bedieningspaneel
-
-Eind week 2 heb ik pas besloten om voor deze eindopdracht te kiezen. Ik heb dus eerst inspiratie gezocht en ben pas begonnen met experimenteren aan het begin van week 3.
-
 ### Experimentjes
 
 Om deze pagina niet te lang te maken kan je alles lezen over elk experiment op de [eindopdracht experimenten pagina](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Eindopdracht-experimenten).
 
-### Belangrijkste iteraties
+## Belangrijkste iteraties
+
+Ik zal mijn belangrijkste iteraties uitleggen aan de hand van experimenten die ik heb gekozen.
+
+## Het gras
+
+Voor het gras experiment heb ik experiment 4 gekozen, omdat dit mijn eerste gras code was die ik uiteindelijk heb kunnen fixen. Het experiment (2) waarbij ik de tutorial van Jhey Tompkins heb gevolgd vond ik iets te ingewikkeld om er echt mee te werken, aangezien ik niet altijd de code begreep en het experiment (3) waarbij ik de `:before` en `:after` heb gebruikt, vond ik niet helemaal mooi, omdat het platter leek dan de andere experimenten.
+
+Gekozen experiment 4 :
+
+[[/images/grass-experiment7.png]]
+
+### Mijn eigen "guide"
+
+Aan de hand van dit gekozen experiment, heb ikvoor mezelf ook een "guide" gemaakt, zodat ik weet hoe ik elementen kan verplaatsen op het scherm in `CSS`:
+
+[[/images/hulp.png]]
+
+## Experiment 2
