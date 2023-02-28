@@ -31,6 +31,8 @@ De volgende feedback van deze week neem ik mee naar volgende week:
 - `CSS` opsplitsen in aparte modules, zodat mijn code overzichtelijk blijft
 - Misschien ook kijken naar `CSS` nesting en of ik dit wil toepassen voor dit project
 
-# Week 4
+# Week 3,5
 
-Ik heb in de vakantie doorgewerkt aan mijn eindopdracht, waardoor ik deze week [dit] af heb kunnen krijgen.
+Ik heb in de vakantie doorgewerkt aan mijn eindopdracht en heb ik de volgende dingen gedaan:
+
+- CSS code opgesplits in verschillende modules om het overzichtelijk te maken

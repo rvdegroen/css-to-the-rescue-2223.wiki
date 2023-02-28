@@ -18,7 +18,7 @@
 
 # Interessante linkjes
 
--[Interesting links](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Interesting-links) ✔
+- [Interesting links](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Interesting-links) ✔
 
 ## Gastcolleges
 
