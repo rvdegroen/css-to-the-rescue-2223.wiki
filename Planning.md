@@ -36,3 +36,4 @@ De volgende feedback van deze week neem ik mee naar volgende week:
 Ik heb in de vakantie doorgewerkt aan mijn eindopdracht en heb ik de volgende dingen gedaan:
 
 - CSS code opgesplits in verschillende modules om het overzichtelijk te maken
+- Verder gewerkt aan het bouwen

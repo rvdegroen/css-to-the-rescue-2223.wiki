@@ -223,20 +223,42 @@ Om deze pagina niet te lang te maken kan je alles lezen over elk experiment op d
 
 ## Belangrijkste iteraties
 
-Ik zal mijn belangrijkste iteraties uitleggen aan de hand van experimenten die ik heb gekozen.
+Ik zal mijn belangrijkste iteraties uitleggen aan de hand van experimenten die ik heb gekozen. Op de [experimenten pagina](https://github.com/rvdegroen/css-to-the-rescue-2223/wiki/Eindopdracht-experimenten) kan je over alle experimenten lezen in detail. Hieronder behandel ik alleen de keuzes die ik heb gemaakt.
 
-## Het gras
+### Experiment 1: het gras
 
-Voor het gras experiment heb ik experiment 4 gekozen, omdat dit mijn eerste gras code was die ik uiteindelijk heb kunnen fixen. Het experiment (2) waarbij ik de tutorial van Jhey Tompkins heb gevolgd vond ik iets te ingewikkeld om er echt mee te werken, aangezien ik niet altijd de code begreep en het experiment (3) waarbij ik de `:before` en `:after` heb gebruikt, vond ik niet helemaal mooi, omdat het platter leek dan de andere experimenten.
+Voor het gras experiment heb ik experiment 1.4 gekozen, omdat dit mijn eerste gras code was die ik uiteindelijk heb kunnen fixen. Het experiment (1.2) waarbij ik de tutorial van Jhey Tompkins heb gevolgd vond ik iets te ingewikkeld om er echt mee te werken, aangezien ik niet altijd de code begreep en het experiment (1.3) waarbij ik de `:before` en `:after` heb gebruikt, vond ik niet helemaal mooi, omdat het platter leek dan de andere experimenten.
 
-Gekozen experiment 4 :
+Gekozen experiment 1.4 :
 
 [[/images/grass-experiment7.png]]
 
 ### Mijn eigen "guide"
 
-Aan de hand van dit gekozen experiment, heb ikvoor mezelf ook een "guide" gemaakt, zodat ik weet hoe ik elementen kan verplaatsen op het scherm in `CSS`:
+Aan de hand van het gras experiment, heb ik voor mezelf ook een "guide" gemaakt, zodat ik weet hoe ik elementen kan verplaatsen op het scherm in `CSS`:
 
 [[/images/hulp.png]]
 
-## Experiment 2
+### Experiment 2: Kleuren
+
+Tijdens het bouwen van mijn huisje, vond ik de roze kleur te fel. Ik ben toen gaan spelen met verschillende kleuren in mijn schets/storyboard bestand. Ik heb de volgende kleur uitgeprobeerd:
+
+[[/images/kleuren-huis.png]]
+
+Hiervan heb ik uiteindelijk versie 2 gekozen, omdat ik versie 1 wilde veranderen. Ik vond versie 1 een te felle roze kleur hebben in vergelijking met het gras. Versie 3 vond ik niet zo mooi, omdat ik zelf niet zo weg ben van de kleur. Het donkere dak daarintegen, vond ik wel beter passen.
+
+Ik heb deze kleuren ook meegenomen in mijn CSS en dit zag er dan zo uit:
+
+[[/images/kleuren.png]]
+
+Dit bestand is te vinden in mijn "house" map.
+
+[[/images/folder-house.png]]
+
+### Re-design
+
+Na het veranderen van de kleuren, begon ik te denken wat ik er nog meer bij wilde maken, omdat ik ineens begon te twijfelen of het wel genoeg was dat ik had bedacht. Ik ben daarna in blender gaan werken voor een "re-design", omdat het in Figma te veel tijd kostte. Ik heb vooral gewerkt met de vormen en niet met de kleuren.
+
+[[/images/house3.png]]
+
+Veel is dus hetzelfde, vooral het huisje is anders en zowel de bomen als de blokken hout voor het kampvuurtje zijn vierkant i.p.v. rond. Ik vond dit meer bij de over-all stijl passen.
