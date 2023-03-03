@@ -276,3 +276,15 @@ Voor de kleuren van de deur ben ik op zoek gegaan naar afbeeldingen van "beige h
 [[/images/inspiratie3.png]]
 
 Tenslotte is geel een complementaire kleur en wordt vaak gebruikt voor het belichten van huizen van binnen, dus heb ik deze kleur gebruikt voor de ramen.
+
+Voor het bouwen ben ik voor mijn re-design `pixels` gaan gebruiken in plaats van `vw` en `vw`. Eerst had ik deze eenheden gebruikt, zodat ik makkelijk kon switchen van laptop naar pc, maar uiteindelijk bleek het veel rekenen te zijn wat mij meer tijd kostte. Verder had ik soms het probleem dat het op de scherm waarop ik het had gemaakt, er goed uit zag en bijvoorbeeld op mijn computer zag het er als volgt uit, wat niet goed is:
+
+[[/images/pixels.png]]
+
+Dit hierboven is het tevens het eindresultaat van mijn eerste design, waar ik mee gestopt ben.
+
+### Andere
+
+1. bedacht om het platform niet te laten zweven, maar als een blok te laten staan op dirt
+2. als je hovert op het platform/huisje, dan gaat deze omhoog en wordt het van nacht naar dag
+3. bovenaan de lucht zie je geanimeerde wolkes, waardoor het meer op een landschap lijkt
