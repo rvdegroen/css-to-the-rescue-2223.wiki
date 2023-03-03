@@ -262,3 +262,17 @@ Na het veranderen van de kleuren, begon ik te denken wat ik er nog meer bij wild
 [[/images/house3.png]]
 
 Veel is dus hetzelfde, vooral het huisje is anders en zowel de bomen als de blokken hout voor het kampvuurtje zijn vierkant i.p.v. rond. Ik vond dit meer bij de over-all stijl passen.
+
+Voor de stijl van het huisje heb ik de volgende afbeelding als inspiratie gebruikt:
+
+[[/images/inspiratie2.png]]
+
+Voor de kleuren heb ik de volgende afbeelding als inspiratie gebruikt:
+
+[[/images/inspiratie1.png]]
+
+Voor de kleuren van de deur ben ik op zoek gegaan naar afbeeldingen van "beige huizen" en ben heb ik de volgende afbeelding gevonden, waarvan ik de blauwe kleur heb gebruikt voor de deur en de gordijnen:
+
+[[/images/inspiratie3.png]]
+
+Tenslotte is geel een complementaire kleur en wordt vaak gebruikt voor het belichten van huizen van binnen, dus heb ik deze kleur gebruikt voor de ramen.
