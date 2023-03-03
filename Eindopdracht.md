@@ -271,7 +271,7 @@ Voor de kleuren heb ik de volgende afbeelding als inspiratie gebruikt:
 
 [[/images/inspiratie1.png]]
 
-Voor de kleuren van de deur ben ik op zoek gegaan naar afbeeldingen van "beige huizen" en ben heb ik de volgende afbeelding gevonden, waarvan ik de blauwe kleur heb gebruikt voor de deur en de gordijnen:
+Voor de kleuren van de deur ben ik op zoek gegaan naar afbeeldingen van "beige huizen" en heb ik de volgende afbeelding gevonden, waarvan ik de blauwe kleur heb gebruikt voor de deur en de gordijnen:
 
 [[/images/inspiratie3.png]]
 
@@ -282,6 +282,16 @@ Voor het bouwen ben ik voor mijn re-design `pixels` gaan gebruiken in plaats van
 [[/images/pixels.png]]
 
 Dit hierboven is het tevens het eindresultaat van mijn eerste design, waar ik mee gestopt ben.
+
+### Schoorsteen
+
+Tijdens het bouwen, vond ik het leuker om de schoosteen maar toch op het dak te maken, omdat ik de ruimte tussen de ramen heel mooi en knus vond staan.
+
+Dit is hoe het huisje eruit eindelijk uitziet met de nieuwe schoortsteen (dit is in CSS):
+
+[[/images/chimney.png]]
+
+###
 
 ### Andere
 
