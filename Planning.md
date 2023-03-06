@@ -33,7 +33,17 @@ De volgende feedback van deze week neem ik mee naar volgende week:
 
 # Week 3,5
 
-Ik heb in de vakantie doorgewerkt aan mijn eindopdracht en heb ik de volgende dingen gedaan:
+Ik heb in de vakantie doorgewerkt aan mijn eindopdracht en heb ik de volgende dingen gedaan:'
 
-- CSS code opgesplits in verschillende modules om het overzichtelijk te maken
-- Verder gewerkt aan het bouwen
+1. Ik heb mijn opdracht afgebouwd: alles wat ik erin wilde hebben staat erin.
+2. Ik heb mijn CSS code opgesplits in verschillende modules om dit overzichtelijk te houden.
+3. Ik ben begonnen met animeren en hovers.
+
+Ik heb nog niet:
+
+1. Input elementen gebruikt, waarmee ik bepaalde dingen kan aansturen.
+2. Animaties gefixed, zodat het veld niet beweegt als je deze ververst.
+
+# Week 4
+
+In week 4 heb ik mijn "mislukte" animaties vanuit week 3,5 (vakantie) opgelost, waardoor de hele pagina niet springt als je deze ververst.

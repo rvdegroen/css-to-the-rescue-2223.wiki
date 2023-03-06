@@ -291,7 +291,13 @@ Dit is hoe het huisje eruit eindelijk uitziet met de nieuwe schoortsteen (dit is
 
 [[/images/chimney.png]]
 
-###
+### Animaties
+
+In de vakantie (week 3,5) heb ik wolkjes geanimeerd en een "springende heading" waarop staat "hover me". Er was alleen een probleempje: als ik de pagina verversde, dan sprong de body eigenlijk omhoog, omdat ik `transform` voor deze animaties heb gebruitk. Hier is een afbeelding om te demonstreren wat ik precies bedoel:
+
+[[/images/animeerprobleem.png]]
+
+Dit heb ik uiteindelijk in week 4 opgelost, door in plaats van `transform`, gewoon `top`, `botton`, `left` & `right` te gebruiken.
 
 ### Andere
 
