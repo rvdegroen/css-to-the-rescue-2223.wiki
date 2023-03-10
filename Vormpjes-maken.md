@@ -1,5 +1,11 @@
 # Inhoud
 
+- [Inhoud](#inhoud)
+- [Verschillende vormpjes](#verschillende-vormpjes)
+- [Gradients](#gradients)
+- [Isometrie 3D](#isometrie-3d)
+- [Reflectie](#reflectie)
+
 # Verschillende vormpjes
 
 Je kan allerlei verschillende vormpjes maken met https://bennettfeely.com/clippy/.

@@ -1,5 +1,10 @@
 # Inhoud
 
+- [Inhoud](#inhoud)
+- [Color spaces](#color-spaces)
+- [Color functions](#color-functions)
+- [Color contrast](#color-contrast)
+
 # Color spaces
 
 Je hebt verschillende color spaces waarin je kan werken. Een color space is een bepaalde kleuren hoeveelheid. De color space kan het uiterlijk van de kleur veranderen. Het kiezen van een color space is ook afhankelijk hoeveel kleuren een bepaald scherm of systeem dat aan kan.

@@ -1,6 +1,28 @@
 # Inhoud
 
-# Notes dump
+- [Inhoud](#inhoud)
+- [Wie is Kilian Valkhof?](#wie-is-kilian-valkhof-)
+- [Waar gaat Kilian Valkhof het over hebben?](#waar-gaat-kilian-valkhof-het-over-hebben-)
+- [Choose the least powerful language suitable for a given purpose](#choose-the-least-powerful-language-suitable-for-a-given-purpose)
+- [Custom toggles](#custom-toggles)
+- [Datalist](#datalist)
+- [Color ipv colorpicker](#color-ipv-colorpicker)
+- [Complex page transitions](#complex-page-transitions)
+  - [Smooth scroll](#smooth-scroll)
+  - [Scroll margin top voor onder de heading](#scroll-margin-top-voor-onder-de-heading)
+- [Target helder laten zien als je scrollt](#target-helder-laten-zien-als-je-scrollt)
+- [Position sticky](#position-sticky)
+- [Carousels](#carousels)
+- [Lazy loading](#lazy-loading)
+- [Force downloads attribute](#force-downloads-attribute)
+- [Accordions and modals](#accordions-and-modals)
+- [Dialogs](#dialogs)
+- [JS ontwijken in de toekomst](#js-ontwijken-in-de-toekomst)
+- [Selectmenu](#selectmenu)
+- [Container queries](#container-queries)
+- [:has parent selector](#-has-parent-selector)
+- [Scroll linked animations](#scroll-linked-animations)
+- [Take-aways](#take-aways)
 
 # Wie is Kilian Valkhof?
 

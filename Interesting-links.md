@@ -1,5 +1,12 @@
 # Inhoud
 
+- [Inhoud](#inhoud)
+- [Codepens](#codepens)
+- [CSS Vormpjes](#css-vormpjes)
+- [CSS Motion](#css-motion)
+- [Isometrie 3D](#isometrie-3d)
+- [Overig](#overig)
+
 # Codepens
 
 ## Manuel Matuzovic

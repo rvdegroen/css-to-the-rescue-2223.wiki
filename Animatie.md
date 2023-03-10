@@ -1,5 +1,13 @@
 # Inhoud
 
+- [Over deze pagina](#over-deze-pagina)
+- [Animation keyframes](#animation-keyframes)
+- [Animation properties](#animation-properties)
+- [Animatie voorbeeld: veranderen van kleur](#animatie-voorbeeld--veranderen-van-kleur)
+- [Animation chaining](#animation-chaining)
+- [Take-aways](#take-aways)
+- [Reflectie](#reflectie)
+
 # Over deze pagina
 
 Deze pagina is alles wat we hebben besproken tijdens de animation workshop, gegeven door Sanne.

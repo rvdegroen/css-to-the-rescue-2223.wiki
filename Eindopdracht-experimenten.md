@@ -1,5 +1,11 @@
 # Inhoud
 
+- [Over deze pagina](#over-deze-pagina)
+- [Over mijn eindopdracht](#over-mijn-eindopdracht)
+- [Experiment 1: het gras](#experiment-1--het-gras)
+- [Experiment 2: Kleuren](#experiment-2--kleuren)
+- [Verder](#verder)
+
 # Over deze pagina
 
 Op deze pagina zal ik al mijn experimenten van het modulair bedieningspaneel (mijn huidige eindopdracht) toelichten.

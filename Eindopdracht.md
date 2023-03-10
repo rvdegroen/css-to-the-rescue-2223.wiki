@@ -1,5 +1,38 @@
 # Inhoud
 
+- [Inhoud](#inhoud)
+- [Eindopdracht](#eindopdracht)
+  - [Mijn keuze voor de eindopdracht](#mijn-keuze-voor-de-eindopdracht)
+- [Interactieve vuurwerkshow](#interactieve-vuurwerkshow)
+  - [Inspiratie](#inspiratie)
+    - [Codepens](#codepens)
+    - [Moodboard](#moodboard)
+    - [Woordweb](#woordweb)
+  - [Ideeën](#idee-n)
+  - [Storyboard](#storyboard)
+  - [Experimentje](#experimentje)
+- [Modulair bedieningspaneel](#modulair-bedieningspaneel)
+  - [Inspiratie](#inspiratie-1)
+    - [Codepens](#codepens-1)
+    - [Moodboard](#moodboard-1)
+    - [Woordweb](#woordweb-1)
+  - [Ideeën](#idee-n-1)
+    - [Gekozen ideeën](#gekozen-idee-n)
+  - [Storyboard](#storyboard-1)
+    - [Experimentjes](#experimentjes)
+  - [Belangrijkste iteraties](#belangrijkste-iteraties)
+    - [Experiment 1: het gras](#experiment-1--het-gras)
+    - [Mijn eigen "guide"](#mijn-eigen--guide-)
+    - [Experiment 2: Kleuren](#experiment-2--kleuren)
+    - [Re-design](#re-design)
+    - [Schoorsteen](#schoorsteen)
+    - [Animaties](#animaties)
+    - [Gradient transition background](#gradient-transition-background)
+    - [Pauze speel button](#pauze-speel-button)
+    - [Schoorsteen rook](#schoorsteen-rook)
+  - [Eindresultaat: Cozy Homey](#eindresultaat--cozy-homey)
+- [Eindreflectie](#eindreflectie)
+
 # Eindopdracht
 
 Voor de eindopdracht kon ik een keuze maken uit de volgende 4 opdrachten:
@@ -312,6 +345,8 @@ Ik ben er uiteindelijk achter gekomen, dat ik beter een aparte div kan gebruiken
 Ik merkte aan mijn laptop dat de wolken animatie heel veel aan mijn laptop's geheugen trok en heb ik bedacht om een pauze knop daarvoor te maken. Ik wilde hiervoor natuurlijk een `input` gebruiken, dus moest dit een sibling element zijn van de wolkes. Dit betekent dat de `input` in mijn `main` moest en mijn `main` is gedraaid 45 graden, om alles isometrisch te maken. Ik heb voor de play/pause `input` `skew` moeten gebruiken, om dit element "recht" te trekken, wat me na enige lange tijd wel is gelukt.
 
 Om te weten hoe de `input` werkte met andere elementen, heb ik deze codepen als inspiratie gebruikt: https://codepen.io/rvdegroen/pen/poOdvza.
+
+Overigens heb ik ook veel clippy gebruikt (ook voor de schoorsteen).
 
 ### Schoorsteen rook
 

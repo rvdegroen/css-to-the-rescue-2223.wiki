@@ -1,5 +1,10 @@
 # Inhoud
 
+- [Inhoud](#inhoud)
+- [Over deze workshop](#over-deze-workshop)
+- [Coole voorbeelden](#coole-voorbeelden)
+- [Reflectie](#reflectie)
+
 # Over deze workshop
 
 In deze workshop hebben wij het gehad over verschillende gradients. In totaal zijn er 6, maar er zijn 3 belangrijke, waar ik het over ga hebben en waar wij ht over hebben gehad.

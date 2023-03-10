@@ -1,5 +1,11 @@
 # Inhoud
 
+- [Inhoud](#inhoud)
+- [Wat zijn filters?](#wat-zijn-filters-)
+- [Filters](#filters)
+- [Codepen voorbeeld](#codepen-voorbeeld)
+- [Reflectie](#reflectie)
+
 # Wat zijn filters?
 
 Filters kan je gebruiken voor het manipuleren van een afbeelding, SVG of iconen. Zo hoef je bijvoorbeeld niet in Figma te gaan om je zwarte iconen, wit te maken, want dit kan je met CSS filters doen.

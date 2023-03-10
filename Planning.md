@@ -1,5 +1,13 @@
 # Inhoud
 
+- [Inhoud](#inhoud)
+- [Week 1](#week-1)
+- [Week 2](#week-2)
+- [Week 3](#week-3)
+- [Week 3,5](#week-3-5)
+- [Week 4](#week-4)
+- [Eindreflectie](#eindreflectie)
+
 # Week 1
 
 In week 1 zijn wij begonnen met het kennismakings experimentje. De klas werd verdeelt in verschillende groepjes o.b.v. welke broche/button wij hadden gepakt uit het hoedje van Vasilis.
