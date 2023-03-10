@@ -297,10 +297,70 @@ In de vakantie (week 3,5) heb ik wolkjes geanimeerd en een "springende heading" 
 
 [[/images/animeerprobleem.png]]
 
-Dit heb ik uiteindelijk in week 4 opgelost, door in plaats van `transform`, gewoon `top`, `botton`, `left` & `right` te gebruiken.
+Dit heb ik uiteindelijk in week 4 opgelost, door in plaats van `transform`, gewoon `top`, `botton`, `left` & `right` te gebruiken (dit heeft me heel veel tijd gekost).
 
-### Andere
+Voor de h1 animatie, heb ik deze allereerst hoog staan, zodat het veld niet kan verplaatsen, wanneer deze naar beneden springt. Eerst begon ik deze animatie op een lagere Y punt, maar dit zorgde er weer voor dat mijn veld verlaatste als ik het venster verversde.
 
-1. bedacht om het platform niet te laten zweven, maar als een blok te laten staan op dirt
-2. als je hovert op het platform/huisje, dan gaat deze omhoog en wordt het van nacht naar dag
-3. bovenaan de lucht zie je geanimeerde wolkes, waardoor het meer op een landschap lijkt
+### Gradient transition background
+
+Eerst dacht ik dat het niet zo moeilijk zou zijn om een gradient background te gebruiken voor mijn opdracht, maar uiteindelijk blijkt dit erg veel tijd te hebben gekost, omdat het onmogelijk was om een gradient als achtergrond te gebruiken EN van kleur te laten veranderen als ik op de `main` hover. Ik heb hiervoor veel gegoogled en ben er toen uiteindelijk achter gekomen. Ik weet niet of ik de bronnen eerder ergens anders in deze wiki heb vernoemd, maar op dit moment kan ik deze niet vinden. De bronnen zouden alleen mij laten zien hoe ik andere elementen kan beïnvloeden met een hover, inhoudelijk heb ik NIKS gebruikt verder, dus echt een "bron" noem ik het niet.
+
+Ik ben er uiteindelijk achter gekomen, dat ik beter een aparte div kan gebruiken voor de achtergrond en dat ik deze met de `::after` class kan transitionen met `opacity`. Ik heb geprobeerd om de gradient transition op andere manieren te doen, maar eerlijk gezegd begreep ik het vaak niet of lukte het niet en dit wil.
+
+### Pauze speel button
+
+Ik merkte aan mijn laptop dat de wolken animatie heel veel aan mijn laptop's geheugen trok en heb ik bedacht om een pauze knop daarvoor te maken. Ik wilde hiervoor natuurlijk een `input` gebruiken, dus moest dit een sibling element zijn van de wolkes. Dit betekent dat de `input` in mijn `main` moest en mijn `main` is gedraaid 45 graden, om alles isometrisch te maken. Ik heb voor de play/pause `input` `skew` moeten gebruiken, om dit element "recht" te trekken, wat me na enige lange tijd wel is gelukt.
+
+Om te weten hoe de `input` werkte met andere elementen, heb ik deze codepen als inspiratie gebruikt: https://codepen.io/rvdegroen/pen/poOdvza.
+
+### Schoorsteen rook
+
+Ik wilde voor mijn schoorsteen rook animeren, alleen dat was best lastig. Ik wilde hiervoor ook een `input` gebruiken, alleen bestond mijn schoorsteen uit meerdere elementen en als ik de `:checked` class op alle verschillende elementen had toegevoegd, dan kreeg ik niet wat ik wilde hebben: een animatie dat normaal speelt als je erop klikt en dat weer stopt als je er opnieuw op klikt.
+
+Als oplossing heb ik een aparte `input` element gemaakt en deze zoveel mogelijk over de schoorsteen laten lopen met o.a. `::after` of `::before`, zodat de `input` 1 element blijft en deze naar mijn verwachting blijft werken. Het was wel lastig om een paneel te roteren, dus dit heeft mij ook veel tijd gekost. Ik had gewild dat de input paneel helemaal over de schoorsteen ging, maar dat is niet het geval (er mist een klein stukje), maar daar kan ik mee leven, aangezien ik het niet kan oplossen.
+
+## Eindresultaat: Cozy Homey
+
+Voor het eindresultaat heb ik door gebrek aan tijd, een aantal design elementen niet toegvoegd (het kampvuurtje, de geanimeerde bomen, iets dat licht geeft). Dit kwam vooral omdat heel veel dingen veel tijd kostte, maar ik heb daar wel veel van geleerd.
+
+Ik heb de naam Cozy Homey gekozen, omdat ik mijn huisje gewoon zo schattig, klein en knussig eruit vond zien.
+
+Screenshots van mijn eindresultaat:
+
+[[./images/night.png]]
+
+[[./images/day.png]]
+
+Uiteindelijke interacties die er wel in zitten:
+
+[[./images/interaction.png]]
+
+Recap van de afgelopen weken:
+
+1. Mijn eerste schets:
+
+[[./images/1.png]]
+
+2. Mijn tweede schets (model):
+
+[[./images/2.png]]
+
+3. Mijn derde iteratie (CSS):
+
+[[./images/3.png]]
+
+4. Mijn vierde schets (model):
+
+[[./images/4.png]]
+
+5. Mijn eindresultaat:
+
+[[./images/day.png]]
+
+# Eindreflectie
+
+Dit is dezelfde eindreflectie als op de pagina planning:
+
+Als kleine toevoeging, hier een kleine eindreflectie.
+
+Voor ik met deze opdracht begon, was ik heel erg enthousiast over het vuurwerk. Uiteindelijk wilde ik iets minder abstract maken en toen ik het idee van het huisje kreeg begon ik echt zin te krijgen in dit vak, dat ik zelfs bijna mijn hele vakantie heb besteed aan CSS, zonder dat dit als huiswerk voelde. Het was soms wel heel erg moeilijk. Kleine dingetjes kosten veel tijd en geduld of duurde veel moeite om het uit te zoeken, maar uiteindelijk is het het allemaal waard geweest. Ik heb helaas niet alles kunnen maken wat ik wilde maken, maar ik ben super trots op wat ik wel heb gemaakt, omdat ik weet hoeveel tijd ik in deze opdracht heb gestoken. Ik wist niet dat je zoveel coole dingen kan maken, alleen met CSS.
