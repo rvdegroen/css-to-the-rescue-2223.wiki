@@ -362,35 +362,35 @@ Ik heb de naam Cozy Homey gekozen, omdat ik mijn huisje gewoon zo schattig, klei
 
 Screenshots van mijn eindresultaat:
 
-[[./images/night.png]]
+[[/images/night.png]]
 
-[[./images/day.png]]
+[[/images/day.png]]
 
 Uiteindelijke interacties die er wel in zitten:
 
-[[./images/interaction.png]]
+[[/images/interaction.png]]
 
 Recap van de afgelopen weken:
 
 1. Mijn eerste schets:
 
-[[./images/1.png]]
+[[/images/1.png]]
 
 2. Mijn tweede schets (model):
 
-[[./images/2.png]]
+[[/images/2.png]]
 
 3. Mijn derde iteratie (CSS):
 
-[[./images/3.png]]
+[[/images/3.png]]
 
 4. Mijn vierde schets (model):
 
-[[./images/4.png]]
+[[/images/4.png]]
 
 5. Mijn eindresultaat:
 
-[[./images/day.png]]
+[[/images/day.png]]
 
 # Eindreflectie
 
