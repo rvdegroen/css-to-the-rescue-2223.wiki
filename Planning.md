@@ -46,4 +46,20 @@ Ik heb nog niet:
 
 # Week 4
 
-In week 4 heb ik mijn "mislukte" animaties vanuit week 3,5 (vakantie) opgelost, waardoor de hele pagina niet springt als je deze ververst.
+Week 4 was de laatste week waarin wij hebben gewerkt. Helaas was ik deze week de hele week ziek, maar ik wilde vooral verder gaan met het uitwerken van de opdracht.
+
+In week 4 heb ik mijn "mislukte" animaties vanuit week 3,5 (vakantie) opgelost, waardoor de hele pagina niet springt als je deze ververst. Dit gaat om de `"cloud"` animaties en de `h1 hover` animaties.
+
+Verder heb ik mij deze week ook verdiept in hoe ik de inputs kan gebruiken en heb ik deze kennis toegepast (ik heb dit aan iemand gevraagd).
+
+Deze week heb ik ook mijn gradient backbground toegepast en uitgezocht hoe ik een transition kan maken.
+
+Tenslotte heb ik kleine animaties toegevoegd (chimney smoke), kleine controls (deur, play/pause button) en heb ik mijn readme getypt.
+
+# Eindreflectie
+
+Dit is dezelfde eindreflectie als op de pagina eindopracht:
+
+Als kleine toevoeging, hier een kleine eindreflectie.
+
+Voor ik met deze opdracht begon, was ik heel erg enthousiast over het vuurwerk. Uiteindelijk wilde ik iets minder abstract maken en toen ik het idee van het huisje kreeg begon ik echt zin te krijgen in dit vak, dat ik zelfs bijna mijn hele vakantie heb besteed aan CSS, zonder dat dit als huiswerk voelde. Het was soms wel heel erg moeilijk. Kleine dingetjes kosten veel tijd en geduld of duurde veel moeite om het uit te zoeken, maar uiteindelijk is het het allemaal waard geweest. Ik heb helaas niet alles kunnen maken wat ik wilde maken, maar ik ben super trots op wat ik wel heb gemaakt, omdat ik weet hoeveel tijd ik in deze opdracht heb gestoken. Ik wist niet dat je zoveel coole dingen kan maken, alleen met CSS.

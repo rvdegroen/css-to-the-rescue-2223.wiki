@@ -100,3 +100,7 @@ Voor versie 2 wilde ik kijken hoe een donker dak zou staan met een wit-achtig hu
 Voor versie 3 wilde ik het roze huisje niet loslaten en heb ik een andere roze kleur gebruikt met een donker dak, alleen vond ik de roze kleur niks.
 
 Uiteindelijk heb ik voor versie 2 gekozen, vanwege alle genoemde redenen.
+
+# Verder
+
+Ik heb meerdere kleine experimenten gedaan, die eigenlijk te veel zijn om dit allemaal uit te leggen. Ik heb daarom besloten om verder te verwijzen naar de eindopdracht pagina, waarin ik verder alles uitleg.
